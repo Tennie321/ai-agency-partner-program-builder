@@ -1,0 +1,53 @@
+{
+  "product": "AI Agency Referral Partner Program Builder",
+  "version": "1.0",
+  "updated": "2026-07-17",
+  "description": "Zero-dependency Python CLI tool that generates complete referral partner programs. Produces program overview docs, partner agreements, onboarding workflows, CSV tracking templates, co-marketing calendars, and revenue projection reports across 15 industries, 15 service lines, 4 partner tiers (Affiliate/Silver/Gold/Platinum), and 5 commission models (one-time, recurring, hybrid, fee-per-referral, revenue share).",
+  "features": [
+    "6 output types: program overview, legal agreement, onboarding workflow, CSV tracking template, co-marketing calendar, revenue projection report",
+    "4 partner tiers with escalating commission structures (20-35% recurring)",
+    "5 commission models (one-time, recurring, hybrid, fee-per-referral, revenue share)",
+    "15 industries x 15 service lines (225 combinations)",
+    "Zero external dependencies — pure Python 3 stdlib",
+    "Interactive single-run mode and batch mode"
+  ],
+  "tiers": {
+    "affiliate": {
+      "name": "Affiliate Partner",
+      "commission": "20-30% one-time",
+      "min_commitment": "None"
+    },
+    "silver": {
+      "name": "Silver Partner",
+      "commission": "25% recurring + 10% bonus",
+      "min_commitment": "1 referral/quarter"
+    },
+    "gold": {
+      "name": "Gold Partner",
+      "commission": "30% recurring + 15% bonus",
+      "min_commitment": "3 referrals/quarter"
+    },
+    "platinum": {
+      "name": "Platinum Partner",
+      "commission": "35% recurring + 20% bonus",
+      "min_commitment": "5 referrals/quarter"
+    }
+  },
+  "commission_models": [
+    "one_time: Flat fee or percentage, paid once per new client",
+    "recurring: Percentage of ongoing revenue for life of relationship",
+    "hybrid: One-time bonus + reduced recurring commission",
+    "fee_per_referral: Fixed payment per qualified lead",
+    "revenue_share: Percentage of total project revenue"
+  ],
+  "industries": [
+    "SaaS", "Agency", "Consulting", "E-Commerce", "Healthcare",
+    "Real Estate", "Financial Services", "Education", "Hospitality",
+    "Manufacturing", "Legal", "Nonprofit", "Technology",
+    "Construction", "Professional Services"
+  ],
+  "suggested_price": 14,
+  "bundle_price": 37,
+  "agency_price": 97,
+  "file": "2026-07-17_ai_referral_partner_builder.py"
+}
